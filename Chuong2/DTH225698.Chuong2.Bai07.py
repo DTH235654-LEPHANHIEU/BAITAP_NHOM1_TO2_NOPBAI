@@ -1,0 +1,5 @@
+# Câu lệnh nhập từ bàn phím input()
+# Nhập chuỗi: name = input("Nhập tên của bạn: ")
+# Nhập số nguyên: n = int(input("Nhập số nguyên"))
+# Nhập số thực: f = float(input("Nhập số thực"))
+# Nhập nhiều giá trị cùng lúc: a, b = input("Nhập hai số").split()
